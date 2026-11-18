@@ -3,9 +3,8 @@ FROM ghcr.io/daemonless/base-exec:${BASE_VERSION}
 
 ARG FREEBSD_ARCH=amd64
 ARG PKG_NAME="prosody"
-{% if packages == pkgname %}ARG PACKAGES="${PKG_NAME}"
-{% else %}ARG PACKAGES="prosody"
-{% endif %}
+ARG PACKAGES="${PKG_NAME}"
+
 LABEL org.opencontainers.image.title="Prosody" \
       org.opencontainers.image.description="Lightweight XMPP chat server, easy to set up and extend." \
       org.opencontainers.image.source="https://github.com/daemonless/prosody" \
