@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-04T22:41:35Z",
+  "generated": "2026-11-19T08:52:32Z",
   "image": "prosody",
   "tags": {
     "pkg-amd64": {
       "app_version": "13.0.7",
       "arch": "amd64",
-      "generated": "2026-11-04T22:40:21Z",
+      "generated": "2026-11-19T08:51:38Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -364,7 +364,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.2"
           },
           {
             "licenses": [
@@ -406,7 +406,7 @@
     "pkg-latest-amd64": {
       "app_version": "13.0.7",
       "arch": "amd64",
-      "generated": "2026-11-04T22:41:03Z",
+      "generated": "2026-11-19T08:51:56Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -660,7 +660,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.9.0"
+            "version": "2.10.0"
           },
           {
             "licenses": [
@@ -695,7 +695,7 @@
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.70.0"
+            "version": "1.71.0"
           },
           {
             "licenses": [
@@ -765,7 +765,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.2"
           },
           {
             "licenses": [
