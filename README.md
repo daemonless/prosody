@@ -18,13 +18,8 @@ Lightweight XMPP chat server, easy to set up and extend.
 | **Source** | [https://hg.prosody.im/](https://hg.prosody.im/) |
 | **Website** | [https://prosody.im/](https://prosody.im/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` / `pkg` | Installed from the FreeBSD quarterly package repository. | Most users — recommended. |
-| `pkg-latest` | Installed from the FreeBSD latest package repository. | Alternative build. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -114,6 +109,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Prosody** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install prosody
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -172,6 +175,12 @@ Modules that serve HTTP, such as WebSocket or file sharing, listen on 5280 and 5
 |------|----------|-------------|
 | `5222` | TCP | Client connections |
 | `5269` | TCP | Connections from other XMPP servers |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` / `pkg` | Installed from the FreeBSD quarterly package repository. | Most users — recommended. |
+| `pkg-latest` | Installed from the FreeBSD latest package repository. | Alternative build. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
