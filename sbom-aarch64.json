@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T12:40:43Z",
+  "generated": "2026-12-04T15:03:33Z",
   "image": "prosody",
   "tags": {
     "pkg-aarch64": {
       "app_version": "13.0.7",
       "arch": "aarch64",
-      "generated": "2026-12-03T12:38:51Z",
+      "generated": "2026-12-04T15:01:25Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -418,9 +418,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "13.0.7",
+      "app_version": "13.0.8",
       "arch": "aarch64",
-      "generated": "2026-12-03T12:38:55Z",
+      "generated": "2026-12-04T15:01:29Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -681,7 +681,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.10.0"
+            "version": "2.11.0_1"
           },
           {
             "licenses": [
@@ -689,7 +689,7 @@
               "Unicode-3.0"
             ],
             "name": "icu",
-            "version": "76.1,1"
+            "version": "76.1_1,1"
           },
           {
             "licenses": [
@@ -703,21 +703,21 @@
               "BSD2CLAUSE"
             ],
             "name": "libedit",
-            "version": "3.1.20260512,1"
+            "version": "3.1.20260512_1,1"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "libevent",
-            "version": "2.1.13"
+            "version": "2.1.13_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.71.0"
+            "version": "1.71.0_1"
           },
           {
             "licenses": [
@@ -731,7 +731,7 @@
               "MIT"
             ],
             "name": "lua54",
-            "version": "5.4.8"
+            "version": "5.4.8_1"
           },
           {
             "licenses": [
@@ -787,7 +787,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
@@ -801,14 +801,14 @@
               "MIT"
             ],
             "name": "prosody",
-            "version": "13.0.7"
+            "version": "13.0.8"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "unbound",
-            "version": "1.26.2"
+            "version": "1.26.2_1"
           }
         ],
         "go": [],
