@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-07T00:51:18Z",
+  "generated": "2026-12-07T01:50:41Z",
   "image": "prosody",
   "tags": {
     "pkg-aarch64": {
       "app_version": "13.0.8",
       "arch": "aarch64",
-      "generated": "2026-12-07T00:49:32Z",
+      "generated": "2026-12-07T01:48:55Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -420,7 +420,7 @@
     "pkg-latest-aarch64": {
       "app_version": "13.0.8",
       "arch": "aarch64",
-      "generated": "2026-12-07T00:49:35Z",
+      "generated": "2026-12-07T01:48:58Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
