@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T13:01:31Z",
+  "generated": "2026-12-21T09:52:33Z",
   "image": "prosody",
   "tags": {
     "pkg-aarch64": {
       "app_version": "13.0.8",
       "arch": "aarch64",
-      "generated": "2026-12-17T12:59:00Z",
+      "generated": "2026-12-21T09:50:33Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -420,7 +420,7 @@
     "pkg-latest-aarch64": {
       "app_version": "13.0.8",
       "arch": "aarch64",
-      "generated": "2026-12-17T12:59:05Z",
+      "generated": "2026-12-21T09:50:39Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -808,7 +808,7 @@
               "BSD3CLAUSE"
             ],
             "name": "unbound",
-            "version": "1.26.2_1"
+            "version": "1.26.3"
           }
         ],
         "go": [],
