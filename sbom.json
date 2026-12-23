@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T09:14:56Z",
+  "generated": "2026-12-23T13:56:35Z",
   "image": "prosody",
   "tags": {
     "pkg-amd64": {
@@ -418,9 +418,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "13.0.8",
+      "app_version": "13.0.9",
       "arch": "amd64",
-      "generated": "2026-12-15T15:18:30Z",
+      "generated": "2026-12-23T13:55:56Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -801,7 +801,7 @@
               "MIT"
             ],
             "name": "prosody",
-            "version": "13.0.8"
+            "version": "13.0.9"
           },
           {
             "licenses": [
