@@ -3,7 +3,7 @@ name: prosody
 x-daemonless:
   title: "Prosody"
   icon: ":simple-xmpp:"
-  category: "Network"
+  category: "Automation & Comms"
   description: "Lightweight XMPP chat server, easy to set up and extend."
   upstream_url: "https://hg.prosody.im/"
   web_url: "https://prosody.im/"
